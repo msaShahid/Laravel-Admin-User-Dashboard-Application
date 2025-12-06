@@ -34,8 +34,8 @@ This is a **Laravel 12** application with **Inertia.js + React** for frontend re
 
 1. **Clone the repository**
 `
-git clone https://github.com/yourusername/laravel-admin-dashboard.git
-cd laravel-admin-dashboard
+[git clone https://github.com/yourusername/laravel-admin-dashboard.git](https://github.com/msaShahid/Laravel-Admin-User-Dashboard-Application.git)
+cd Laravel-Admin-User-Dashboard-Application
 `
 
 2. **Install PHP dependencies**
